@@ -34,7 +34,7 @@ Changelog = "https://github.com/brett-fitz/jirapi/blob/main/CHANGELOG.md"
 [dependency-groups]
 dev = [
     "ruff>=0.15.6",
-    "ty>=0.0.23",
+    "ty>=1.4.0",
 ]
 test = [
     "pytest>=9.0.2",
